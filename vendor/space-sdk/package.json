@@ -1,0 +1,25 @@
+{
+  "name": "@hatch/space-sdk",
+  "version": "0.0.0-local",
+  "private": true,
+  "description": "Local shim for the Muse-internal @hatch/space-sdk (not on public npm). Only implements the surface this repo imports, so npm install and typecheck work outside Muse. The real SDK runs inside the Muse Space runtime.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./client": {
+      "types": "./client.d.ts",
+      "default": "./client.js"
+    },
+    "./build": {
+      "types": "./build.d.ts",
+      "default": "./build.js"
+    }
+  },
+  "dependencies": {
+    "@tanstack/react-query": "5.100.10",
+    "zod": "4.4.3"
+  }
+}
