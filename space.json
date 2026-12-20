@@ -1,0 +1,8 @@
+{
+  "description": "A 3D anime-style ninja village travel map of Taiwan counties where the user records visited and want-to-visit food and travel places as small buildings.",
+  "entry": "client/dist/index.html",
+  "name": "旅遊忍者村",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "lv-you-ren-zhe-cun"
+}
